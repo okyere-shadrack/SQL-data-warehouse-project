@@ -1,6 +1,6 @@
 # 🏗️ Data Warehouse and Analytics Project
 
-Welcome to the **Data Warehouse and Analytics Project** repository! 🚀
+Welcome to the **Data Warehouse and Analytics Project** repository! 
 
 This project showcases a comprehensive, end-to-end data warehouse and analytics solution,from designing and building the data warehouse to generating actionable business insights. It is crafted as a portfolio project that highlights industry best practices in **data engineering** and **data analytics**.
 
