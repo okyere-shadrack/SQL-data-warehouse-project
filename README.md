@@ -6,30 +6,30 @@ This project showcases a comprehensive, end-to-end data warehouse and analytics 
 
 ---
 
-## 📋 Project Requirements
+##  Project Requirements
 
-### 🛠️ Building the Data Warehouse (Data Engineering)
+###  Building the Data Warehouse (Data Engineering)
 
-#### 🎯 Objectives
+####  Objectives
 Develop a modern data warehouse using **SQL Server** to consolidate sales data, enabling analytical reporting and informed decision-making.
 
-#### 📐 Specifications
-- **📥 Data Sources:** Import data from two source systems (**ERP** and **CRM**) provided as CSV files.
-- **🧹 Data Quality:** Cleanse and resolve data quality issues prior to analysis.
-- **🔗 Integration:** Combine both sources into a single, user-friendly data model designed for analytical queries.
-- **🗂️ Scope:** Focus on the latest dataset only — historical data memorization is not required.
-- **📝 Documentation:** Provide clear documentation of the data model to support both business stakeholders and analytics teams.
+####  Specifications
+- ** Data Sources:** Import data from two source systems (**ERP** and **CRM**) provided as CSV files.
+- ** Data Quality:** Cleanse and resolve data quality issues prior to analysis.
+- ** Integration:** Combine both sources into a single, user-friendly data model designed for analytical queries.
+- ** Scope:** Focus on the latest dataset only — historical data memorization is not required.
+- ** Documentation:** Provide clear documentation of the data model to support both business stakeholders and analytics teams.
 
 ---
 
 ### 📊 Analytics and Reporting (Data Analytics)
 
-#### 🎯 Objective
+####  Objective
 Develop SQL-based analytics to deliver detailed insights into:
 
-- 👥 **Customer Behavior**
-- 🛍️ **Product Preference**
-- 📈 **Sales Trends**
+-  **Customer Behavior**
+-  **Product Preference**
+-  **Sales Trends**
 
 These insights empower stakeholders with key business metrics, enabling strategic decision-making.
 
@@ -41,20 +41,20 @@ This project is licensed under the [MIT License](License). You are free to use, 
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
-Hi there! I'm **Shadrack Okyere** — a passionate **Data Engineer and Data Scientist** on a mission to build data pipelines that solve real-world problems. 🌍
+Hi there! I'm **Shadrack Okyere** — a passionate **Data Engineer and Data Scientist** on a mission to build data pipelines that solve real-world problems. 
 
 I love turning raw, messy data into clean, reliable, and meaningful systems that empower organizations to make smarter decisions. Whether it's designing robust data warehouses, crafting efficient ETL pipelines, or uncovering insights through analytics, I enjoy every step of the journey from **raw data to real impact**.
 
-### 🚀 What I Do
+###  What I Do
 - 🏗️ **Data Engineering** — Designing and building scalable data warehouses and pipelines
 - 🧠 **Data Science** — Transforming data into actionable insights and predictive models
 - 📊 **Analytics** — Delivering clear, decision-ready reporting for stakeholders
 - 🧹 **Data Quality** — Ensuring data is clean, trustworthy, and analysis-ready
 
 
-### 🌱 Always Learning
+###  Always Learning
 I'm continuously exploring modern data tools, cloud technologies, and best practices to stay at the forefront of the data world — because in data, the journey never stops.
 
 ### 🤝 Let's Connect
