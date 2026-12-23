@@ -12,8 +12,8 @@ The Gold layer is the **business-ready, consumption layer** of the data warehous
 
 | Object | Type | Grain | Primary Sources | Consumers |
 |---|---|---|---|---|
-| `gold.dim_customers` | View | One row per customer | `silver.crm_cust_info`, `silver.erp_cust_az12`, `silver.erp_loc_a101` | BI, reporting, segmentation |
-| `gold.dim_products` | View | One row per active product (`prd_end_dt IS NULL`) | `silver.crm_prd_info`, `silver.erp_px_cat_g1v2` | BI, product analytics |
+| `gold.dim_customers` | Dimension | One row per customer | `silver.crm_cust_info`, `silver.erp_cust_az12`, `silver.erp_loc_a101` | BI, reporting, segmentation |
+| `gold.dim_products` |Dimension | One row per active product (`prd_end_dt IS NULL`) | `silver.crm_prd_info`, `silver.erp_px_cat_g1v2` | BI, product analytics |
 | `gold.fact_sales` | Fact | One row per sales order line | `silver.crm_sales_details` + dimensions | Revenue, sales performance |
 
 ### Star Schema Relationships
