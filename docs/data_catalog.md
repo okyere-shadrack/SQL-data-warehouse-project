@@ -1,4 +1,4 @@
-# Gold Layer Data Dictionary
+# Data Dictionary for Gold Layer
 
 ## Overview
 
